@@ -155,15 +155,15 @@ Outlines the timeline we want for getting this thing done on time.
 
 | Week   | Front-End Goal| Back-End Goal |
 |--------|---------------|---------------| 
-| 2  | Profile Page, Friend Search Page | * |
+|2/5-2/12| Main Menu + Friends List Design| Social Mode Refactor + Adding Friends + Friends Search + Firebase Messaging + FB & Silent Login |
 | 3-4    |  Begin wire frames   |     *        |
 | 5-6    |  UI Plan Finished   |     *        |
 | 7-8    |  Login Page, Main Menu  | Determine API, Integrate API, Studio, and Firebase|
-| 8-9     |  Profile Page, Friend Search Page  | User Registration,  Distance Tracking Algorithm (start on/finish)|
-| 9-10     | Map Interface, Invite Friends to Session Page |  Distance Tracking Algorithm, Extend Algorithm to Two Users|
+| 8-9    |  Profile Page, Friend Search Page  | User Registration,  Distance Tracking Algorithm (start on/finish)|
+| 9-10   | Map Interface, Invite Friends to Session Page |  Distance Tracking Algorithm, Extend Algorithm to Two Users|
 | 10-11  |Stat tracking Page, Messaging Page |Modify Algorithm for Competitive Mode, Invite Friends Functionality  |
 | 11-12  |Test app with phones, Map Menu, Create sessions|Integrate MapBox SDK, Allow User tracking via MapBox| 
-| 12-13 | Create access buttons on map UI, Create GUI for map| Send/receive user data from database |
+| 12-13  | Create access buttons on map UI, Create GUI for map| Send/receive user data from database |
 
 ## 6. Team Members
 * Aaron Marroquin
