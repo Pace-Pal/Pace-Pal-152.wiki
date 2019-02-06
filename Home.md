@@ -156,7 +156,7 @@ Outlines the timeline we want for getting this thing done on time.
 | Week   | Front-End Goal| Back-End Goal |
 |--------|---------------|---------------| 
 |2/5-2/12| Main Menu + Friends List Design| Social Mode Refactor + Adding Friends + Friends Search + Firebase Messaging + FB & Silent Login |
-| 3-4    |  Begin wire frames   |     *        |
+|2/12/-2/19| Login Page + Line in mapbox| Collaborative Mode + Competitive Mode + |
 | 5-6    |  UI Plan Finished   |     *        |
 | 7-8    |  Login Page, Main Menu  | Determine API, Integrate API, Studio, and Firebase|
 | 8-9    |  Profile Page, Friend Search Page  | User Registration,  Distance Tracking Algorithm (start on/finish)|
